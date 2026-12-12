@@ -9,7 +9,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF6B35&center=true&vCenter=true&width=650&lines=Setting+Sail+Into+Full-Stack+Development;Charting+the+RESTful+Seas;Searching+for+the+One+Piece+of+Clean+Code;Welcome+Aboard%2C+Nakama!" alt="Typing SVG" />
 
 ![Bounty](https://img.shields.io/badge/BOUNTY-₿500%2C000%2C000-red?style=for-the-badge&labelColor=1a1a1a)
-![Status](https://img.shields.io/badge/CREW_STATUS-Rookie_Navigator-FFD700?style=for-the-badge&labelColor=1a1a1a)
+![Status](https://img.shields.io/badge/CREW_STATUS-Rookie_Captain-FFD700?style=for-the-badge&labelColor=1a1a1a)
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dinalekefitlhile@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-2E9FFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://quietone21.github.io/myResume/)
